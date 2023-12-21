@@ -10,4 +10,15 @@ Google Compute Engine (GCE) is an infrastructure as a service (IaaS) offering th
 
 > If you haven't already, set up authentication. [Authentication](https://cloud.google.com/compute/docs/authentication) is the process by which your identity is verified for access to Google Cloud services and APIs. To run code or samples from a local development environment, you can authenticate to Compute Engine as follows.
 
-* Include information on customizing instance configurations and specifications.
+**_All the instructions are shown in Terraform._**
+
+
+**Create a VM instance from a public image**
+
+Google, open source communities, and third-party vendors provide and maintain [public OS images](https://cloud.google.com/compute/docs/images#os-compute-support). By default, all Google Cloud projects can create VMs from public OS images. However, if your Google Cloud project has a defined list of [trusted images](https://cloud.google.com/compute/docs/images/restricting-image-access), you can use only the images on that list to create a VM.
+
+
+To create a VM, you can use the [google_compute_instance resource](https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/compute_instance)
+
+
+
